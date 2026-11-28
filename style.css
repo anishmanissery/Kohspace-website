@@ -40,6 +40,10 @@ footer {
 .videos {
   max-width: 100%;
 }
+video.no-audio-controls::-webkit-media-controls-mute-button,
+video.no-audio-controls::-webkit-media-controls-volume-slider {
+    display: none !important;
+}
 
 /* Ticker tape 
 -------------------------*/
